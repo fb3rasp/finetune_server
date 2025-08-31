@@ -1,0 +1,8 @@
+.DS_Store
+.env
+nzism_training_data.json
+__pycache__
+_data
+_incoming
+_trash
+.env
