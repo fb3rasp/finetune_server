@@ -1,0 +1,14 @@
+# Updated requirements for RTX 5060 Ti compatibility
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+transformers==4.41.2
+peft==0.10.0
+accelerate==0.30.1
+datasets==2.19.1
+trl==0.8.6
+bitsandbytes>=0.41.0
+requests
+pyyaml
+typing-extensions
+
